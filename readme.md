@@ -1,18 +1,17 @@
-# Organizador de Arquivos por Extensão
+# File Organizer by Extension
 
-Este é um script simples em **Node.js** que organiza arquivos dentro de uma pasta, movendo-os para subpastas de acordo com sua extensão.
+This is a simple **Node.js** script that organizes files inside a folder by moving them into subfolders according to their extension.
 
-## Como usar
+## How to Use
 
-1. Clone ou baixe este repositório.
-2. Certifique-se de ter o **Node.js** instalado na sua máquina.
-3. Crie uma pasta chamada `arquivos` no mesmo diretório do script.
-4. Coloque dentro da pasta `arquivos` alguns arquivos variados (ex: `.jpg`, `.txt`, `.pdf`).
+1. Clone or download this repository.
+2. Make sure you have **Node.js** installed on your machine.
+3. Create a folder named `arquivos` in the same directory as the script.
+4. Place some files with different extensions inside the `arquivos` folder (e.g., `.jpg`, `.txt`, `.pdf`).
 
-## Executando o script
+## Running the Script
 
-Abra o terminal no diretório do projeto e rode:
+Open a terminal in the project directory and run:
 
 ```bash
 node organizador.js
-```
